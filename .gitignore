@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.bak.*
+DEVELOPMENT.md
+PROJECT.md
+evaluation_*.md
+p0_fix_summary.md
+results.tsv
+test-prompts.json
